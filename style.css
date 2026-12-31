@@ -1,0 +1,68 @@
+body {
+    background-color: white;
+    font-family:'poppins';
+    text-align: center;
+    margin: 20px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns:  repeat(3, 1fr);
+    gap: 10px;
+    margin: 30px 100px;
+    padding: 30px;
+}
+.card{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    padding: 10px;
+}
+
+img{
+    height:auto;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+}
+.cardBase{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.star-rating{
+    color: #f89e32;
+    font-size: 18px;
+    text-align: center;
+
+}
+button{
+    font-weight: bold;
+    padding: 15px;
+    font-size: medium;
+    color: aliceblue;
+    background-color: #f89e32;
+    border: none;
+    border-radius: 25px;
+}
+
+
+p {
+    color: gray;
+}
+
+
+@media (max-width: 1024px) {
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .cards{
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
